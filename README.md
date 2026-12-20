@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v15
+
+Local call voice fixed for real: a voice pack now counts as ready only when it is complete (model, tokens, and the full espeak-ng data the native engine validates). An incomplete pack left by an interrupted extraction is detected and repaired automatically — only the 21 MB voice pack is re-downloaded, never the AI model. Extraction is verified in a temp folder before it replaces the live pack. Audio output now uses universal PCM 16-bit instead of PCM float, with output state/write checks, and empty generated audio is treated as a failure that triggers repair and the other voice instead of silent no-sound.
+
 ## v14
 
 Call voice fixed and much faster: a downloaded local voice pack is now detected wherever its files are, so the call actually speaks (with the other voice as fallback and the real error shown if anything fails). Speech recognition language is always auto-detected — speak Arabic or English, no manual language setting. The 4B model is rebuilt with ARM dotprod/fp16/i8mm + KleidiAI kernels, more threads, flash attention and a Q8 KV cache, shorter voice prompts, and sentence-streamed speech, so replies start sooner.
