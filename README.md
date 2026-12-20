@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v21
+
+Clean Egyptian Arabic voice. Arabic replies are now spoken by tiny-voca-neural, a clean Cairene Egyptian female voice (Apache-2.0), replacing the earlier Egyptian voice whose quality was noisy. Text is phonemized on-device with an Egyptian Arabic (arz) espeak-ng fork and spoken by a small neural model, fully offline. Tested before shipping: Egyptian samples transcribed back intelligibly by the Egyptian recognition model, generation about 30x faster than realtime in desktop tests, clean pause floor, continuous streamed playback with no per-sentence gaps. One-time download: Egyptian voice 38 MB in 2 parts, pause/cancel/background; English stays on the previous voice, which is also the Arabic fallback while downloading. Updating never re-downloads the AI model.
+
 ## v20
 
 Egyptian Arabic quality. Speech recognition now uses an Egyptian fine-tuned Whisper large-v3-turbo (int8, one-time 1.0 GB download in 3 parts, pause/cancel/background; the old recognition pack stays as fallback and the call still works while it downloads). Benchmarked before shipping on Egyptian and English samples against Whisper-small, Whisper-turbo and Qwen3-ASR: it was the only one that wrote مامتي، كده، صباح الخير correctly (small wrote منتي/صباع, Qwen3-ASR wrote كذا/منتج) and English stayed clean. Replies now match the spoken language exactly: English speech gets an English-only reply, Arabic speech gets an Egyptian-dialect-only reply (no فصحى, no Maghrebi words), enforced in the prompt from the detected language. Updating never re-downloads the AI model.
