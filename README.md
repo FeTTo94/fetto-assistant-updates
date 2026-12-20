@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v20
+
+Egyptian Arabic quality. Speech recognition now uses an Egyptian fine-tuned Whisper large-v3-turbo (int8, one-time 1.0 GB download in 3 parts, pause/cancel/background; the old recognition pack stays as fallback and the call still works while it downloads). Benchmarked before shipping on Egyptian and English samples against Whisper-small, Whisper-turbo and Qwen3-ASR: it was the only one that wrote مامتي، كده، صباح الخير correctly (small wrote منتي/صباع, Qwen3-ASR wrote كذا/منتج) and English stayed clean. Replies now match the spoken language exactly: English speech gets an English-only reply, Arabic speech gets an Egyptian-dialect-only reply (no فصحى, no Maghrebi words), enforced in the prompt from the detected language. Updating never re-downloads the AI model.
+
 ## v19
 
 Strong optimization and smooth voice. The model now stays loaded (no reload when the screen recreates or the same model is re-selected), the fixed system prompt is prefilled right after loading so the first reply only processes your turn, decode threads are tuned to the fast cores (4 decode / 6 prefill, was 6/8 oversubscribed with voice), context/batch are right-sized (1536/256), token callbacks are batched. Voice generation steps return to the tested quality point (speaker 8, 4 steps: Arabic 0.99 / English 1.00 round-trip similarity, same as 8 steps at half the generation time), voice and recognition warm up in the background at startup, and speech now plays through one continuous audio stream with generation running ahead and a prebuffer — no per-sentence restart gaps. The finished line shows measured prefill / first-token / tokens-per-second. Updating never re-downloads the AI model.
