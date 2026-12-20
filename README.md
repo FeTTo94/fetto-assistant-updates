@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v18
+
+Arabic/English voice fixed and tested before shipping. Recognition now uses Whisper-small (one-time 639 MB download, pause/cancel/background; older packs stay as fallback) with a single auto-detect decode restricted to Arabic and English — the old forced-Arabic/forced-English scoring was removed because Whisper forced into the wrong language translates instead of producing gibberish, which made Arabic be understood as English and vice versa. Tested on Arabic and English speech samples: correct language 6/6, and Whisper-small Egyptian Arabic is clearly more accurate than Whisper-base. The speaking voice now uses the clearest tested Supertonic speaker at higher quality steps and natural speed (Arabic round-trip similarity 0.99 in tests). Updating never re-downloads the AI model.
+
 ## v17
 
 Responsive UI for phones and tablets, and much better speech recognition. Buttons are never cut off: the layout now sizes itself from the actual window, keeps clear of the status/navigation bars and display cutouts, call buttons are equal-width shrink-to-fit, the side panel and avatar scale to the screen, and on tablets the content sits in a centered column instead of stretching edge to edge. Recognition upgrades from Whisper-tiny to Whisper-base (one-time 208 MB download, pause/cancel/background; the old pack stays as fallback) and is locked to Arabic and English only — no more Arabic heard as Dutch. The same audio is decoded as Arabic and as English in parallel and the plausible result wins, with peak normalization and gentler voice detection so soft speech and first letters are not dropped. Call reply speed from v16 is kept. Updating never re-downloads the AI model.
