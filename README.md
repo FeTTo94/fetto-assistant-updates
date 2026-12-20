@@ -20,7 +20,7 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
-## v11
+## v12
 
 Chat and voice replies fixed: chunked prompt processing, tiny prompt for normal chat (tools only for action requests), model self-test at load, clear errors instead of silent typing, 45-second watchdog.
 

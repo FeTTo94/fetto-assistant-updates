@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v11.apk",
-  "notes": "Chat and voice replies fixed. Root cause: the system+tools prompt exceeded the native 512-token batch, so prompt processing failed and the reply was empty (typing bubble forever, silent call). Now prompt prefill is chunked, normal chat uses a tiny prompt (tools are only sent for action requests), the model runs a self-test at load, incomplete/invalid model files are reported clearly, and a watchdog stops a stuck reply after 45 seconds with a real error message instead of silence.",
-  "tag": "v11",
-  "versionCode": 11,
-  "versionName": "11.0"
+  "apk": "FeTTo-Assistant-v12.apk",
+  "notes": "Small chat buttons: send arrow, microphone in the middle (talk instead of typing, speech fills the box and sends automatically), and stop. Voice call sound fixed: the app now picks a real installed text-to-speech voice (Arabic first, then any voice), speaks a greeting when the call starts so you hear the voice immediately, and if an engine stays silent it automatically rotates to the next TTS engine and retries instead of replying with no sound.",
+  "tag": "v12",
+  "versionCode": 12,
+  "versionName": "12.0"
 }
