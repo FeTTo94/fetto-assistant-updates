@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v19
+
+Strong optimization and smooth voice. The model now stays loaded (no reload when the screen recreates or the same model is re-selected), the fixed system prompt is prefilled right after loading so the first reply only processes your turn, decode threads are tuned to the fast cores (4 decode / 6 prefill, was 6/8 oversubscribed with voice), context/batch are right-sized (1536/256), token callbacks are batched. Voice generation steps return to the tested quality point (speaker 8, 4 steps: Arabic 0.99 / English 1.00 round-trip similarity, same as 8 steps at half the generation time), voice and recognition warm up in the background at startup, and speech now plays through one continuous audio stream with generation running ahead and a prebuffer — no per-sentence restart gaps. The finished line shows measured prefill / first-token / tokens-per-second. Updating never re-downloads the AI model.
+
 ## v18
 
 Arabic/English voice fixed and tested before shipping. Recognition now uses Whisper-small (one-time 639 MB download, pause/cancel/background; older packs stay as fallback) with a single auto-detect decode restricted to Arabic and English — the old forced-Arabic/forced-English scoring was removed because Whisper forced into the wrong language translates instead of producing gibberish, which made Arabic be understood as English and vice versa. Tested on Arabic and English speech samples: correct language 6/6, and Whisper-small Egyptian Arabic is clearly more accurate than Whisper-base. The speaking voice now uses the clearest tested Supertonic speaker at higher quality steps and natural speed (Arabic round-trip similarity 0.99 in tests). Updating never re-downloads the AI model.
