@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v23.apk",
-  "notes": "Forced Arabic hearing, no thinking, one voice model per role. Speech recognition language is now forced to Arabic with transcribe (never auto-detect, never translate), with an Egyptian initial prompt, so everyday Egyptian is no longer heard as Hebrew/English/other languages. Thinking is disabled with /no_think in every prompt and think content is never streamed or spoken. Voice activity detection tracks room noise, needs two voice frames to start, and the mic is muted while the assistant speaks so it cannot hear itself. Accumulated voice models are cleaned up: exactly one active model per role (Egyptian recognition, tiny-voca Egyptian voice for Arabic, Supertonic for English); old Piper voices and old Whisper packs are deleted once replacements are ready. Arabic replies are spoken only by the Egyptian tiny-voca voice, never a fallback male/English voice. Speed: shorter spoken replies, less recognition tail padding, faster watchdog. Tested before shipping on Egyptian phrases: forced-Arabic recognition transcribed the Egyptian samples correctly in Arabic script, and no-think replies stayed Egyptian with no think output. Updating never re-downloads the AI model.",
-  "tag": "v23",
-  "versionCode": 23,
-  "versionName": "23.0"
+  "apk": "FeTTo-Assistant-v24.apk",
+  "notes": "New Egyptian speech recognition model, no more repetition loops. The 1.0 GB Egyptian Whisper-turbo did not understand everyday Egyptian on the phone (it heard \"سامعاني كويس\" as gibberish), so recognition is replaced with Drone Transcripter 4 Mini (CC-BY-4.0), a 115M FastConformer model fine-tuned on about 967 hours of Egyptian speech, running locally through sherpa-onnx. Benchmarked before shipping on the same Egyptian clips: near-perfect transcripts where Whisper garbled and truncated, about 0.5s decode instead of 6-9s, and a one-time download of only 131 MB in 4 parts (pause/cancel/background); the old 1.0 GB pack is deleted once the new one is ready. The reply loop (\"بس بس بس...\") is fixed three ways: repetition penalties in the sampler (there were none), the prefilled reply starter that pushed the model into loops is removed, and a loop guard stops generation and collapses repeated words if they ever appear. Two Egyptian example exchanges anchor replies in Masri. Updating never re-downloads the AI model.",
+  "tag": "v24",
+  "versionCode": 24,
+  "versionName": "24.0"
 }
