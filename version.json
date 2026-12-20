@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v21.apk",
-  "notes": "Clean Egyptian Arabic voice. Arabic replies are now spoken by tiny-voca-neural, a clean Cairene Egyptian female voice (Apache-2.0), replacing the earlier Egyptian voice whose quality was noisy. Text is phonemized on-device with an Egyptian Arabic (arz) espeak-ng fork and spoken by a small neural model, fully offline. Tested before shipping: Egyptian samples transcribed back intelligibly by the Egyptian recognition model, generation about 30x faster than realtime in desktop tests, clean pause floor, continuous streamed playback with no per-sentence gaps. One-time download: Egyptian voice 38 MB in 2 parts, pause/cancel/background; English stays on the previous voice, which is also the Arabic fallback while downloading. Updating never re-downloads the AI model.",
-  "tag": "v21",
-  "versionCode": 21,
-  "versionName": "21.0"
+  "apk": "FeTTo-Assistant-v22.apk",
+  "notes": "Fast call, Egyptian voice, reply in your language. Root causes fixed: the reply language was taken from the recognizer's language tag instead of your actual words (Arabic in could still get an English reply) — now the script of what you said decides, the voice prompt is written in Egyptian Arabic with an Egyptian starter, and a wrong-language sentence is never spoken, it is regenerated. The useless Language: Auto button is removed. Arabic always uses the Egyptian tiny-voca voice (downloaded first if missing, never silently replaced), and the call greets you in Egyptian without waiting for the English voice or recognition upgrade packs. Speed for Redmi Turbo 4 Pro (Dimensity 8400-Ultra, 12 GB): inference pinned to the fastest cores, 6 decode / 8 prefill threads, larger prefill batch, tiny voice prompt with no history drag, 40-token spoken replies streamed sentence by sentence, light one-time voice preload (no longer loading every voice pack against the model), single recognizer (no duplicate 1 GB copies), faster first spoken sound, and the avatar no longer redraws 30 times a second while idle. Tested before shipping: Arabic/English recognition language correct, Egyptian prompt replies in Egyptian 6/6 on the same 4B model. Updating never re-downloads the AI model or voice packs.",
+  "tag": "v22",
+  "versionCode": 22,
+  "versionName": "22.0"
 }
