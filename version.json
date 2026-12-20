@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v26.apk",
-  "notes": "New default model for chat and voice: Zill Core 4B v1, an Egyptian-Arabic fine-tune of the abliterated (reduced-refusal) Huihui Qwen3.5-4B, Q4_K_M GGUF (2.6 GB) downloaded directly from Hugging Face in the app, no token. It downloads beside the old model and only becomes active after it completes and loads; the old model stays selectable in Options. Chat and voice prompts now treat Ahmed as an adult and answer consensual adult topics frankly without refusal or moralizing. Weird vague Arabic replies fixed: voice replies are no longer cut at 32 tokens (now 80), sampling is more natural (temperature 0.55, top-p 0.9), Qwen3.5-family thinking is disabled with its empty think block, and incomplete think text is never shown or spoken. Two more uncensored options were added to Options, Hugging Face models: Qwen3 4B Instruct 2507 uncensored and Qwen3.5 4B Huihui abliterated. Updating never re-downloads the AI model; downloading the new Egyptian model is one press in Options, Update.",
-  "tag": "v26",
-  "versionCode": 26,
-  "versionName": "26.0"
+  "apk": "FeTTo-Assistant-v27.apk",
+  "notes": "Direct answers, much faster chat, and Zill actually active. Root cause of the evasive weird reply and the 356-token / 9-second prefill: chat sent a long English identity prompt plus 1000 characters of history every turn, so the 4B parroted old fragments instead of answering. Chat now uses a short stable Egyptian/English prefix (warmed into the KV cache right after the model loads, so the first reply only processes your sentence), keeps only the last exchange as context, and smalltalk plus \"can you talk +18?\" get an instant direct natural answer with no model wait. Adult topics are answered frankly and directly in the prompt for both chat and voice. A saved legacy model preference can no longer silently keep the old model active after Zill Core 4B finishes downloading: a complete Zill file now wins at startup, and the finished line shows the active model file name so it is verifiable on screen. Updating never re-downloads the AI model.",
+  "tag": "v27",
+  "versionCode": 27,
+  "versionName": "27.0"
 }
