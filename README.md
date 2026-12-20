@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v14
+
+Call voice fixed and much faster: a downloaded local voice pack is now detected wherever its files are, so the call actually speaks (with the other voice as fallback and the real error shown if anything fails). Speech recognition language is always auto-detected — speak Arabic or English, no manual language setting. The 4B model is rebuilt with ARM dotprod/fp16/i8mm + KleidiAI kernels, more threads, flash attention and a Q8 KV cache, shorter voice prompts, and sentence-streamed speech, so replies start sooner.
+
 ## v13
 
 Fully local voice: the app now carries its own voice engine (sherpa-onnx). Arabic and English Piper voices plus Whisper speech recognition download once (21 MB + 21 MB + 116 MB, pause/cancel/background, resume), then voice call and the chat microphone work completely offline — no phone text-to-speech or speech service is used at all, so it works even on phones with no TTS voice. New clean WhatsApp/Telegram-style microphone icon. Press Call and just talk: it listens, understands, and replies by voice, hands-free.
