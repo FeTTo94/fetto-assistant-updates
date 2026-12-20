@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v6.apk",
-  "notes": "Tool-calling: tell the assistant what to do and it uses the app tools itself - connectors (open/share/email), motion graphics (animated title, also over your own video), video edit (trim, grab frame, extract audio), audio trim, image edit/describe, skills, avatar, model and update. Avatar/status shows each tool step. Model download is now direct from public HuggingFace (Qwen3-4B-Instruct-2507 Q4_K_M, 2.4 GB, resumable, no token) - no GitHub large-file upload needed. Black & grey UI, clean layout, English-only UI, no-token updates.",
-  "tag": "v6",
-  "versionCode": 6,
-  "versionName": "6.0"
+  "apk": "FeTTo-Assistant-v7.apk",
+  "notes": "Muse-style avatar system: avatar image in a circle at the top, animated states (idle breathing, thinking orbit, working pulse, creating-avatar morph crossfade), tell it \"change your avatar to X\" to generate a new look on device or \"edit your avatar, add sunglasses\" to edit the current look, preset looks with thumbnails, previous looks history with restore, gallery pick, save to gallery, reset to default. Name, personality and avatar belong to the app, not the model - they persist across model switches, skills and restarts. Every download (update, model, vision, GGUF import) now has a download bar with Pause/Resume and Cancel; resume continues from the partial file via HTTP Range, never from zero. Downloads keep running in the background with the screen off via a foreground service and an ongoing notification with progress and Pause/Resume/Cancel actions. Black & grey UI, English-only, no-token updates.",
+  "tag": "v7",
+  "versionCode": 7,
+  "versionName": "7.0"
 }
