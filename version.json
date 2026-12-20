@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v7.apk",
-  "notes": "Muse-style avatar system: avatar image in a circle at the top, animated states (idle breathing, thinking orbit, working pulse, creating-avatar morph crossfade), tell it \"change your avatar to X\" to generate a new look on device or \"edit your avatar, add sunglasses\" to edit the current look, preset looks with thumbnails, previous looks history with restore, gallery pick, save to gallery, reset to default. Name, personality and avatar belong to the app, not the model - they persist across model switches, skills and restarts. Every download (update, model, vision, GGUF import) now has a download bar with Pause/Resume and Cancel; resume continues from the partial file via HTTP Range, never from zero. Downloads keep running in the background with the screen off via a foreground service and an ongoing notification with progress and Pause/Resume/Cancel actions. Black & grey UI, English-only, no-token updates.",
-  "tag": "v7",
-  "versionCode": 7,
-  "versionName": "7.0"
+  "apk": "FeTTo-Assistant-v8.apk",
+  "notes": "Gallery avatar fixed: choosing an image from the gallery now actually shows (sampled decode, EXIF rotation, centre-crop square max 1024px; a full-resolution photo was too large for the avatar canvas to draw). The 2D preset/generate/edit avatar options and previous-looks history are removed - the Avatar panel is now only Choose from gallery and Reset to default symbiote. On upgrade any procedural 2D avatar saved by v7 is removed and the approved symbiote artwork is restored; a gallery pick is kept. Black & grey UI, English-only, tool-calling, no-token updates and model download, Pause/Resume/Cancel background downloads kept.",
+  "tag": "v8",
+  "versionCode": 8,
+  "versionName": "8.0"
 }
