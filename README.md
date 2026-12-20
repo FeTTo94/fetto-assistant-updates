@@ -15,4 +15,7 @@ no token, no sign-in.
   (tell it what to do and it uses the app tools itself), direct public
   HuggingFace model download (Qwen3-4B, no token), load/switch any local GGUF
   model, and Pause/Resume/Cancel on every download with background downloading
-  (foreground service + notification).
+  (foreground service + notification), voice call (talk to the model by
+  voice, it replies by voice, Arabic/English, mute/end), and a Hugging
+  Face models section (live GGUF list with sizes, labelled Recommended /
+  Works but hard / Not recommended for your phone's RAM and storage).

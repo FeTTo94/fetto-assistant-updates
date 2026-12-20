@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v8.apk",
-  "notes": "Gallery avatar fixed: choosing an image from the gallery now actually shows (sampled decode, EXIF rotation, centre-crop square max 1024px; a full-resolution photo was too large for the avatar canvas to draw). The 2D preset/generate/edit avatar options and previous-looks history are removed - the Avatar panel is now only Choose from gallery and Reset to default symbiote. On upgrade any procedural 2D avatar saved by v7 is removed and the approved symbiote artwork is restored; a gallery pick is kept. Black & grey UI, English-only, tool-calling, no-token updates and model download, Pause/Resume/Cancel background downloads kept.",
-  "tag": "v8",
-  "versionCode": 8,
-  "versionName": "8.0"
+  "apk": "FeTTo-Assistant-v9.apk",
+  "notes": "Voice call: tap the call button (or Options > Voice call) and talk to the model by voice; it replies by voice. Speech recognition prefers the on-device recognizer (Android 12+ when the phone provides one, otherwise the device speech service with offline preferred), and replies use the phone's local text-to-speech voice, Arabic or English following the reply. Call screen has the animated avatar (listening/thinking/speaking), live transcript, call timer, Mute, Language (Auto/Arabic/English), tap avatar to interrupt, and End. Hugging Face models section in Options: live list of mobile GGUF models fetched from the Hugging Face API with real file sizes and download counts; reads this phone's RAM, free storage and CPU cores and labels each model Recommended / Works but hard / Not recommended for this phone, with the estimated RAM it needs. Downloads use Pause/Resume/Cancel and keep running in the background; a finished download becomes the active model. Black & grey UI, English-only, gallery avatar, tool-calling, no-token updates kept.",
+  "tag": "v9",
+  "versionCode": 9,
+  "versionName": "9.0"
 }
