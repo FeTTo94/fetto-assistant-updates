@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v12.apk",
-  "notes": "Small chat buttons: send arrow, microphone in the middle (talk instead of typing, speech fills the box and sends automatically), and stop. Voice call sound fixed: the app now picks a real installed text-to-speech voice (Arabic first, then any voice), speaks a greeting when the call starts so you hear the voice immediately, and if an engine stays silent it automatically rotates to the next TTS engine and retries instead of replying with no sound.",
-  "tag": "v12",
-  "versionCode": 12,
-  "versionName": "12.0"
+  "apk": "FeTTo-Assistant-v13.apk",
+  "notes": "Fully local voice: the app now carries its own voice engine (sherpa-onnx). Arabic and English Piper voices plus Whisper speech recognition download once (21 MB + 21 MB + 116 MB, pause/cancel/background, resume), then voice call and the chat microphone work completely offline \u2014 no phone text-to-speech or speech service is used at all, so it works even on phones with no TTS voice. New clean WhatsApp/Telegram-style microphone icon. Press Call and just talk: it listens, understands, and replies by voice, hands-free.",
+  "tag": "v13",
+  "versionCode": 13,
+  "versionName": "13.0"
 }
