@@ -13,12 +13,16 @@ no token, no sign-in.
   an image from your gallery, or reset to the default symbiote), side Options
   panel, skills, connectors, image/audio/video/motion tools, tool-calling
   (tell it what to do and it uses the app tools itself), direct public
-  HuggingFace model download (Qwen3-4B, no token), load/switch any local GGUF
+  HuggingFace model download (Zill Core 4B Egyptian uncensored, no token), load/switch any local GGUF
   model, and Pause/Resume/Cancel on every download with background downloading
   (foreground service + notification), voice call (talk to the model by
   voice, it replies by voice, Arabic/English, mute/end), and a Hugging
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
+
+## v26
+
+New default model for chat and voice: Zill Core 4B v1, an Egyptian-Arabic fine-tune of the abliterated (reduced-refusal) Huihui Qwen3.5-4B, Q4_K_M GGUF (2.6 GB) downloaded directly from Hugging Face in the app, no token. It downloads beside the old model and only becomes active after it completes and loads; the old model stays selectable in Options. Chat and voice prompts now treat Ahmed as an adult and answer consensual adult topics frankly without refusal or moralizing. Weird vague Arabic replies fixed: voice replies are no longer cut at 32 tokens (now 80), sampling is more natural (temperature 0.55, top-p 0.9), Qwen3.5-family thinking is disabled with its empty think block, and incomplete think text is never shown or spoken. Two more uncensored options were added to Options, Hugging Face models: Qwen3 4B Instruct 2507 uncensored and Qwen3.5 4B Huihui abliterated. Updating never re-downloads the AI model; downloading the new Egyptian model is one press in Options, Update.
 
 ## v25
 
