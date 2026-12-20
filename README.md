@@ -20,6 +20,10 @@ no token, no sign-in.
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
 
+## v16
+
+Natural Arabic voice and much faster thinking. The call now speaks with Supertonic-3, a modern on-device voice for Arabic and English (one-time 123 MB download, pause/cancel/background; the old Piper voice stays only as a fallback), with sentence generation overlapping playback so there are no silent gaps. Thinking is cut hard: the model now reuses its KV-cache prefix between turns instead of re-reading the whole conversation every reply, voice replies are one short sentence (64-token cap, recent history only), speech starts at the first clause, end-of-speech detection is quicker, and short clips are no longer transcribed twice. Updating never re-downloads the AI model.
+
 ## v15
 
 Local call voice fixed for real: a voice pack now counts as ready only when it is complete (model, tokens, and the full espeak-ng data the native engine validates). An incomplete pack left by an interrupted extraction is detected and repaired automatically — only the 21 MB voice pack is re-downloaded, never the AI model. Extraction is verified in a temp folder before it replaces the live pack. Audio output now uses universal PCM 16-bit instead of PCM float, with output state/write checks, and empty generated audio is treated as a failure that triggers repair and the other voice instead of silent no-sound.
