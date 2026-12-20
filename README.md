@@ -19,3 +19,7 @@ no token, no sign-in.
   voice, it replies by voice, Arabic/English, mute/end), and a Hugging
   Face models section (live GGUF list with sizes, labelled Recommended /
   Works but hard / Not recommended for your phone's RAM and storage).
+
+## v10
+
+Voice call fixed, truly hands-free: press Call, talk, it listens automatically and replies by voice, with automatic recognizer/TTS fallbacks and no tapping.

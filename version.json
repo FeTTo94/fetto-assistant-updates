@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v9.apk",
-  "notes": "Voice call: tap the call button (or Options > Voice call) and talk to the model by voice; it replies by voice. Speech recognition prefers the on-device recognizer (Android 12+ when the phone provides one, otherwise the device speech service with offline preferred), and replies use the phone's local text-to-speech voice, Arabic or English following the reply. Call screen has the animated avatar (listening/thinking/speaking), live transcript, call timer, Mute, Language (Auto/Arabic/English), tap avatar to interrupt, and End. Hugging Face models section in Options: live list of mobile GGUF models fetched from the Hugging Face API with real file sizes and download counts; reads this phone's RAM, free storage and CPU cores and labels each model Recommended / Works but hard / Not recommended for this phone, with the estimated RAM it needs. Downloads use Pause/Resume/Cancel and keep running in the background; a finished download becomes the active model. Black & grey UI, English-only, gallery avatar, tool-calling, no-token updates kept.",
-  "tag": "v9",
-  "versionCode": 9,
-  "versionName": "9.0"
+  "apk": "FeTTo-Assistant-v10.apk",
+  "notes": "Voice call fixed, truly hands-free: press Call, talk, it listens automatically and replies by voice, loop continues with no tapping the avatar. Fixes: speech recognition and text-to-speech services are now declared visible to the app (Android 11+ package visibility, the likely reason it heard nothing); recognition no longer forces offline Arabic (which fails when the offline pack is missing) and automatically rotates recognizer engine and language (ar-EG, ar, ar-SA, en-US) on errors instead of giving up; silence just keeps listening; partial speech is used if no final result arrives; replies speak with any available phone voice and rotate TTS engines if one fails, with a watchdog so listening always resumes. Black & grey UI, English-only, symbiote avatar, tool-calling, Hugging Face models, Pause/Cancel background downloads and no-token updates kept.",
+  "tag": "v10",
+  "versionCode": 10,
+  "versionName": "10.0"
 }
