@@ -1,7 +1,7 @@
 {
-  "apk": "FeTTo-Assistant-v16.apk",
-  "notes": "Natural Arabic voice and much faster thinking. The call now speaks with Supertonic-3, a modern on-device voice for Arabic and English (one-time 123 MB download, pause/cancel/background; the old Piper voice stays only as a fallback), with sentence generation overlapping playback so there are no silent gaps. Thinking is cut hard: the model now reuses its KV-cache prefix between turns instead of re-reading the whole conversation every reply, voice replies are one short sentence (64-token cap, recent history only), speech starts at the first clause, end-of-speech detection is quicker, and short clips are no longer transcribed twice. Updating never re-downloads the AI model.",
-  "tag": "v16",
-  "versionCode": 16,
-  "versionName": "16.0"
+  "apk": "FeTTo-Assistant-v17.apk",
+  "notes": "Responsive UI for phones and tablets, and much better speech recognition. Buttons are never cut off: the layout now sizes itself from the actual window, keeps clear of the status/navigation bars and display cutouts, call buttons are equal-width shrink-to-fit, the side panel and avatar scale to the screen, and on tablets the content sits in a centered column instead of stretching edge to edge. Recognition upgrades from Whisper-tiny to Whisper-base (one-time 208 MB download, pause/cancel/background; the old pack stays as fallback) and is locked to Arabic and English only \u2014 no more Arabic heard as Dutch. The same audio is decoded as Arabic and as English in parallel and the plausible result wins, with peak normalization and gentler voice detection so soft speech and first letters are not dropped. Call reply speed from v16 is kept. Updating never re-downloads the AI model.",
+  "tag": "v17",
+  "versionCode": 17,
+  "versionName": "17.0"
 }
