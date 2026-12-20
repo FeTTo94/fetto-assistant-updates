@@ -8,6 +8,6 @@ no token, no sign-in.
 
 - Download the latest APK from **Releases**.
 - The AI model runs fully offline on the device.
-- English-only UI, black & grey theme, animated avatar you can regenerate
-  by describing it, side Options panel, skills, connectors, image/audio/
+- English-only UI, black & grey theme, symbiote launcher icon and default avatar
+  (animated ring, regenerable by describing a new look), side Options panel, skills, connectors, image/audio/
   video/motion tools, and load/switch any local GGUF model.
