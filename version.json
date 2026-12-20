@@ -1,1 +1,7 @@
-{"apk": "FeTTo-Assistant-v5.apk", "notes": "New approved symbiote icon: the generated glossy black symbiote artwork is now the launcher icon (all densities, round variant, new launcher alias so launchers refresh it) and the default avatar image inside the animated ring. Black & grey UI, clean layout, English-only UI, updates with no token from the public update channel.", "tag": "v5", "versionCode": 5, "versionName": "5.0"}
+{
+  "apk": "FeTTo-Assistant-v6.apk",
+  "notes": "Tool-calling: tell the assistant what to do and it uses the app tools itself - connectors (open/share/email), motion graphics (animated title, also over your own video), video edit (trim, grab frame, extract audio), audio trim, image edit/describe, skills, avatar, model and update. Avatar/status shows each tool step. Model download is now direct from public HuggingFace (Qwen3-4B-Instruct-2507 Q4_K_M, 2.4 GB, resumable, no token) - no GitHub large-file upload needed. Black & grey UI, clean layout, English-only UI, no-token updates.",
+  "tag": "v6",
+  "versionCode": 6,
+  "versionName": "6.0"
+}
